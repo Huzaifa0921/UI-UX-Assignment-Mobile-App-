@@ -1,0 +1,13 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <style name="Base.Theme.UIHuzaifa" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/primary_navy</item>
+        <item name="colorSecondary">@color/electric_cyan</item>
+        <item name="colorTertiary">@color/accent_blue</item>
+        <item name="android:windowBackground">@color/light_background</item>
+        <item name="colorSurface">@color/card_surface_light</item>
+        <item name="android:textColorPrimary">@color/text_primary_light</item>
+        <item name="android:textColorSecondary">@color/text_secondary_light</item>
+    </style>
+
+    <style name="Theme.UIHuzaifa" parent="Base.Theme.UIHuzaifa" />
+</resources>
